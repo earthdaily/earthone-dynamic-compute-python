@@ -4,6 +4,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## Unreleased
 
+## v2.5.2 - 12/09/2026
+
 ### Fixed
 
 - Propagate the optional `auth` parameter through `GroupBy`, `rasterization`, `compute_map`, and `dot` operations.
